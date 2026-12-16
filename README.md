@@ -7,7 +7,7 @@ Download the pre-built binary from the official kind releases:
 
 #### * Update the System First 
 ```bash 
-~ sudo apt update -y 
+ sudo apt update -y 
 ```
 
 #### 1. Download and install kind (automatically detects x86_64 vs aarch64):bash
@@ -27,26 +27,24 @@ kind version
 
 #### 1. Install the Docker.io 
 ```bash
-~ sudo apt install docker.io 
-~ sudo systemctl enable docker
-~ sudo systemctl start docker 
-~ sudo systemctl status docker 
-~ sudo -i
+ sudo apt install docker.io 
+ sudo systemctl enable docker
+ sudo systemctl start docker 
 ```
 #### 2. Verify the Docker status
 ```bash
-~ sudo systemctl status docker 
-~ sudo -i
+ sudo systemctl status docker 
+
 ```
 #### 3. Verify the Docker version
 
 ```bash
-~ sudo systemctl docker version
+ sudo systemctl docker version
 ```
 #### 4. Switch to Root User 
 
 ```bash
-~ sudo -i
+ sudo -i
 ```
 
 ###  3. Install Kubectl
@@ -59,14 +57,14 @@ curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stabl
 ```
 #### 2. Install it into /usr/local/bin:
 ```bash
-~ sudo install -o root -g root -m 0755 kubectl /usr/local/bin/kubectl
-~ rm kubectl
+ sudo install -o root -g root -m 0755 kubectl /usr/local/bin/kubectl
+ rm kubectl
 
 ```
 
 #### 2. Verify the installation:
 ```bash
-~ kubectl version --client
-
+ kubectl version --client
+```
 ```
 
