@@ -66,5 +66,4 @@ curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stabl
 ```bash
  kubectl version --client
 ```
-```
 
